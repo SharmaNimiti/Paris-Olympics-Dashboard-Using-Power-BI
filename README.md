@@ -1,6 +1,6 @@
 🏅 Paris Olympics 2024 Dashboard
-📌 Overview
 
+📌 Overview
 The Paris Olympics 2024 Dashboard is an interactive data analytics project built using Power BI to visualize and analyze Olympic performance across countries, athletes, and sports.
 
 This dashboard provides meaningful insights into medal distribution, athlete participation, and country-wise performance using intuitive visualizations and dynamic filtering.
